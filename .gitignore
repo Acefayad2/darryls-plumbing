@@ -1,0 +1,4 @@
+.netlify
+.DS_Store
+output
+.playwright-cli
